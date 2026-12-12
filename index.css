@@ -75,7 +75,10 @@
 /* Project tiles, one surface cut by seams */
 .panels { display: grid; gap: var(--rule-hair); background: var(--color-rule); border: var(--rule-hair) solid var(--color-rule); border-radius: var(--radius-card); overflow: hidden; color: var(--color-ink-2); }
 .project-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-.tile { background: var(--color-paper-2); padding: var(--space-xl) var(--space-lg); min-height: 360px; display: grid; gap: var(--space-sm); align-content: start; }
+.tile { background: var(--color-paper-2); padding: var(--space-xl) var(--space-lg); min-height: 360px; display: grid; gap: var(--space-sm); align-content: start; text-decoration: none; color: inherit; }
+.tile h3 { transition: color var(--dur-short) var(--ease-out); }
+.tile:hover h3 { color: var(--color-accent); }
+.tile:hover .tile-stack { color: var(--color-ink-2); }
 .tile-stack { font-size: var(--text-sm); color: var(--color-muted); }
 .tile p:not(.tile-stack) { color: var(--color-muted); }
 
